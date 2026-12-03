@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>小工具 on D1N910-蛋糕</title>
+    <link>https://www.d1n910.com/tools/</link>
+    <description>Recent content in 小工具 on D1N910-蛋糕</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 03 Dec 2026 22:30:00 +0800</lastBuildDate>
+    <atom:link href="https://www.d1n910.com/tools/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>记忆贴纸</title>
+      <link>https://www.d1n910.com/tools/mask-memo/</link>
+      <pubDate>Thu, 03 Dec 2026 22:30:00 +0800</pubDate>
+      <guid>https://www.d1n910.com/tools/mask-memo/</guid>
+      <description>&lt;p&gt;把要背的内容粘贴到下面，点「覆盖」，文字会被随机贴上贴纸。点贴纸默写，答对就撕掉，答错留着，连续错三次自动揭开。再点一次「覆盖」就是新的一轮随机。&lt;/p&gt;&#xA;&lt;p&gt;支持直接粘贴网页富文本，也支持粘贴 Markdown（会自动识别并渲染）；纯文本按原样保留换行。所有处理都在浏览器本地完成，内容不会上传。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
